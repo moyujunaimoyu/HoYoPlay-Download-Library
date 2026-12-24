@@ -1,3 +1,24 @@
+## v1.21.0.394
+### 更新时间 Update Time
+### 更新模式 Update Mode
+**安装以下任一游戏后才推送此版本：  
+This version is only pushed if any of the following games is installed:**
+- 绝区零 Zenless Zone Zero
+
+### 更新内容 Update Details
+<details>
+
+【问题修复】
+- 修复部分场景下的启动器展示异常问题。
+
+[Bug Fixes]
+- Fixed the HoYoPlay display issue in certain scenarios.
+
+</details>
+
+### 下载 Download
+[国服 CN](CN/1.21.0.394.md) | [国际服 Global](Global/1.21.0.394.md) | [渠道服 Channel](Channel/1.21.0.394.md)
+
 ## v1.20.1.392
 ### 更新时间 Update Time
 2026-11-23
